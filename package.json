@@ -42,7 +42,7 @@
     "style-loader": "3.3.3",
     "stylelint-config-standard": "34.0.0",
     "swc-loader": "0.2.3",
-    "terser": "5.18.0",
+    "terser": "5.51.4",
     "ts-loader": "9.4.4",
     "typescript": "5.1.6",
     "webpack": "5.104.1",
